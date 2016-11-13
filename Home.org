@@ -1,0 +1,5 @@
+Welcome to the meta-ruby wiki!
+
+* 2016.11.14 6th
+
+Wiki を使ってみよう

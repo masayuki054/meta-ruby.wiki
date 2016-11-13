@@ -1,5 +1,5 @@
-Welcome to the meta-ruby wiki!
+* meta-ruby wiki!
 
-* 2016.11.14 6th
+** 2016.11.14 6th
 
-Wiki を使ってみよう
+講義中のメモやお知らせに，Wiki を使ってみよう，かな。

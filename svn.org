@@ -1,7 +1,7 @@
 
 * checkout
 : % cd ~/rubys
-: % svn co https://wiki.cis.iwate-u.ac.jp/svn/meta-ruby/2016/じぶん
+: % svn co https://wiki.cis.iwate-u.ac.jp/svn/meta-ruby/2016
 
 * commit 
  % svn add file

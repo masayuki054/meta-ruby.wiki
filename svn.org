@@ -1,0 +1,11 @@
+
+* checkout
+% cd ~/rubys
+% svn co https://wiki.cis.iwate-u.ac.jp/svn/meta-ruby/2016/じぶん
+
+* commit 
+ % svn add file
+ % svn ci -m "message"
+
+* make directory
+% svn mkdir  https://wiki.cis.iwate-u.ac.jp/svn/meta-ruby/2016/じぶん

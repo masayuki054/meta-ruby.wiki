@@ -1,7 +1,13 @@
 * meta-ruby wiki!
+** 201612.12 10th
+GoogleDrive の [[https://drive.google.com/open?id=0BwUWvGKIXA9PM1paM0RkS3FUbVU][学生さんのフォルダ]]
+
+[[http://d.hatena.ne.jp/asakichy/20090421/1240277448][オブジェクト指向の本懐 - Strategic Choice]]
+- [[http://d.hatena.ne.jp/asakichy/20090424/1240533845][オブジェクト指向の本懐（３）・オブジェクト指向黎明期の誤解 - Strategic Choice]]
+- [[http://d.hatena.ne.jp/asakichy/20090425/1240613767][オブジェクト指向の本懐（４）・ソフトウエア開発プロセスの観点 - Strategic Choice]]
 
 ** 2016.11.14 6th
 
 講義中のメモやお知らせに，Wiki を使ってみよう，かな。
 
-[[https://drive.google.com/open?id=0BwUWvGKIXA9PM1paM0RkS3FUbVU][学生さんのフォルダ]]
+

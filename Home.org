@@ -3,3 +3,5 @@
 ** 2016.11.14 6th
 
 講義中のメモやお知らせに，Wiki を使ってみよう，かな。
+
+[[https://drive.google.com/open?id=0BwUWvGKIXA9PM1paM0RkS3FUbVU][学生さんのフォルダ]]
